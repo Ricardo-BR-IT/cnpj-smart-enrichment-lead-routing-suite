@@ -1,0 +1,26 @@
+{
+  "slug": "cnpj-smart-enrichment-lead-routing-suite",
+  "name": "CNPJ Smart Enrichment & Lead Routing Suite",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps Automation for LATAM B2B",
+  "pitch_summary": "Automates CNPJ data enrichment and instantly routes high-value Brazilian leads to the right sales reps, reducing manual research time by 80% and increasing qualified pipeline velocity. Calculates lead score and triggers SLA-based escalation for delayed follow-up.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "enrich_cnpj_data",
+    "route_lead_by_score",
+    "escalate_sla_breach"
+  ],
+  "sample_payload": {
+    "cnpj": "12345678000199",
+    "lead_source": "Website Form",
+    "deal_value": 45000,
+    "sla_hours": 4,
+    "assigned_rep_id": "hubspot_user_9876"
+  },
+  "scopes": [
+    "crm.objects.companies.read",
+    "crm.objects.contacts.write",
+    "crm.objects.deals.write"
+  ],
+  "payment_url": "https://buy.stripe.com/00w3cx1RL1dMe8AeMz9N32d"
+}
